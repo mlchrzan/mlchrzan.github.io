@@ -8,6 +8,7 @@ title: "CV"
 Below is my Curriculum Vitae, available for viewing and download.
 
 Highlights include:
+
 - M.S. in Education Data Science from Stanford University (GPA: 4.1, Dean's Fellowship)
 - Data Scientist at Center for Educational Data Science and Innovation (EDSI)
 - Former Math Master Teacher with 10+ years in K–12 education

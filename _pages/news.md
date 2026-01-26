@@ -3,10 +3,32 @@ permalink: /news/
 title: "News"
 ---
 
-I am thrilled to share that my research paper, "Exploring the Impact of Virtual Reality on Mental Health Interventions," has been accepted for presentation at the American Psychological Association (APA) conference in 2024. I am eagerly anticipating the opportunity to discuss my findings and insights with fellow researchers in San Francisco.
+## March 2026
 
-I am honored to have been awarded the Student Excellence Award for Innovation and Leadership in Technology by the Massachusetts Institute of Technology (MIT) School of Engineering.
+Excited to present "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences" at the Association for Education Finance and Policy (AEFP) conference with co-author Francis A. Pearman, II.
 
-![pic](https://creativecommons.org/wp-content/uploads/2024/03/Close-up_of_the_Brussels_Atomium_on_a_clear_day_cropped-1024x576.jpg)
+## January 2026
 
-I recently presented a study titled "[Understanding the Role of Artificial Intelligence in Improving Healthcare Outcomes](https://www.jhu.edu/)" at the 2023 Healthcare Innovation Symposium. The study explores the potential of AI-driven solutions in revolutionizing patient care and medical diagnostics.
+Published working paper: ["Deeper Roots Before the Storm: Utilizing Machine Learning to Alert School Districts of Permanent School Closures"](https://doi.org/10.26300/qpvx-jv29) with Francis A. Pearman, II and Benjamin W. Domingue (EdWorkingPaper: 25-1210, Annenberg Institute at Brown University).
+
+## June 2025
+
+Graduated from Stanford University with M.S. in Education Data Science (GPA: 4.1). Specialized in causal methods, measurement, networks, and natural language processing.
+
+## April 2025
+
+Started position as Data Scientist at the Center for Educational Data Science and Innovation (EDSI) at the University of Maryland, College Park. Leading research initiatives on AI for equity in education.
+
+Presenting "Foregrounding equity in school closures, mergers, and co-locations" at the American Educational Research Association (AERA) Annual Meeting in Denver with co-authors Khanna, R., Pearman, F. A., Wentworth, L. P., Kim, M., & Lau-Smith, M.
+
+## September 2024
+
+Completed data science contract work with San Francisco Unified School District, developing scenario generation algorithm evaluating 400+ viable school closure scenarios with equity-focused indicators.
+
+## August 2023
+
+Awarded Dean's Fellowship to pursue M.S. in Education Data Science at Stanford University Graduate School of Education.
+
+## 2022
+
+Received Rookie Chess Coach of the Year award from DPSCD STEM Activities Department for building the chess program at my school.

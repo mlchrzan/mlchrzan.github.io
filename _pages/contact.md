@@ -3,22 +3,19 @@ permalink: /contact/
 title: "Contact"
 ---
 
-I'm currently a graduate student pursuing my studies at Cornell University, focusing on Linguistics. Originally from the United States, I've embarked on an academic journey that has taken me across borders. Currently, I'm studying abroad in Germany, immersing myself in the rich academic and cultural landscape of this vibrant country. My time here has been incredibly rewarding, allowing me to engage with top scholars in my field and broaden my perspective on global issues.
+I'm a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) in College Park, Maryland, and a recent graduate of Stanford University's Education Data Science Master's program. With over a decade of experience bridging education practice, policy, and data science, I work at the intersection of machine learning, causal inference, and educational equity.
 
-In addition to my studies in Germany, I recently had the opportunity to visit the UK for a research project. This experience was invaluable, as it allowed me to explore different academic approaches and collaborate with scholars from diverse backgrounds. Currently, I'm continuing my academic endeavors abroad at the University of Aberdeen in Scotland. Here, I'm delving into research projects that delve into Linguistics, further enhancing my academic growth and contributing to the global scholarly community.
+My journey has taken me from the classrooms of Detroit, where I taught mathematics and mentored teacher interns, to Stanford's Graduate School of Education, where I specialized in advanced quantitative methods and AI applications in education. I'm passionate about using data science to create more equitable educational systems and improve outcomes for all students.
+
+I'm always interested in collaborating on research projects, speaking opportunities, and consulting work related to education data science, machine learning for equity, and evidence-based policy. Whether you're a researcher, educator, policymaker, or organization looking to leverage data for educational improvement, I'd love to connect.
+
+**Get in Touch:**
+
+[Email Michael Chrzan](mailto:mlchrzan1@gmail.com?subject=Hello%20from%20your%20website)
 
 
-[Email Jane Stanford](mailto:janestanford@university.edu?subject=Hi%20Jane,%20attn%20website%20reference)
+[LinkedIn Profile](https://www.linkedin.com/in/mlchrzan/)
 
-[Call Jane Stanford](tel:+14155551212)
 
-Centered, but has to use HTML directly
-<div class="text-center">
-  <img src="{{ site.baseurl }}/assets/images/janestanford.jpg" alt="Jane Image">
-</div>
-
-<p>&nbsp;</p>
-Non centered, markdown image
-![Jane Image]({{ site.baseurl }}/assets/images/janestanford.jpg)
 
 
