@@ -3,18 +3,40 @@ permalink: /projects/
 title: "Projects"
 ---
 
-## [Virtual Reality Experience for Historical Tours](https://www.history.com/){:target="_blank"} {#history}
+## School Closure Prediction Research {#closures}
 
-In this project, we developed a virtual reality (VR) experience aimed at enhancing historical tours. Utilizing VR technology, users can immerse themselves in historically significant locations and events, allowing for a more engaging and educational experience. We collaborated with historians and experts to ensure accuracy and authenticity in recreating these environments. Our VR tours cover a range of historical periods and locations, providing users with a unique opportunity to explore the past in a new and immersive way.
+**Paper:** [Deeper Roots Before the Storm: Utilizing Machine Learning to Alert School Districts of Permanent School Closures](https://doi.org/10.26300/qpvx-jv29){:target="_blank"}
 
-## [Personal Finance Assistant](https://www.mint.com/){:target="_blank"} {#finance}
+Developed and evaluated LSTM, XGBoost, and ensemble models to predict large-scale school closures using 18 years of national U.S. school-level data. This research provides early warning systems for school districts and explores the underlying factors that contribute to permanent school closures. The work merges multiple administrative datasets for predictive modeling and policy simulation, helping districts make proactive rather than reactive decisions.
 
-Our team created an personal finance assistant to help users better manage their finances. Leveraging machine learning algorithms, the assistant analyzes users' spending habits, income, and financial goals to provide personalized recommendations and insights. Users can track their expenses, set budget goals, and receive alerts for important financial events. With the aim of promoting financial literacy and responsibility, our assistant aims to empower users to make informed decisions about their money.
+**Conference Presentation:** Association for Education Finance and Policy (AEFP), March 2026 - "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"
 
-## [Smart Home Automation System](https://www.home-assistant.io/){:target="_blank"} {#smarthome}
+## "No Schools Should Be Closed" - NLP Analysis of Community Feedback {#equity}
 
-In this project, we developed a smart home automation system that allows users to control various devices and appliances remotely. Using a central hub and mobile app, users can automate tasks such as adjusting lighting, controlling temperature, and monitoring security cameras. Our system also includes voice control capabilities, enabling users to interact with their smart home using voice commands. With an emphasis on convenience, efficiency, and energy savings, our smart home automation system aims to enhance the modern living experience.
+Utilized natural language processing and topic modeling to analyze racial differences in community feedback about school closure metrics. This project examines how different communities respond to school closure proposals and identifies patterns in concerns and priorities across racial lines. The analysis provides insights into how districts can better engage communities and address equity concerns in closure decisions.
 
-## [Online Learning Platform for STEM Education](https://www.khanacademy.org/){:target="_blank"} {#education}
+## [pairadigm - Python Package for Text Measurement](https://github.com/mlchrzan/pairadigm){:target="_blank"} {#pairadigm}
 
-Our team built an online learning platform specifically focused on STEM education (Science, Technology, Engineering, and Mathematics). The platform offers a wide range of interactive lessons, tutorials, and exercises designed to engage and educate students of all ages. With a diverse array of topics covering everything from basic mathematics to advanced engineering principles, our platform aims to make STEM education accessible and enjoyable for learners around the world. Through hands-on activities and real-world examples, we strive to inspire the next generation of scientists, engineers, and innovators.
+Author of a Python library designed to streamline the creation of high-quality, continuous measurement scales from text using Large Language Models (LLMs). The package enables researchers and practitioners to develop robust measurement instruments for analyzing text data at scale, with applications in education research, social science, and beyond.
+
+## edfinr - Education Finance Data Analysis in R {#edfinr}
+
+**Package:** [edfinr on GitHub](https://bellwetherorg.github.io/edfinr){:target="_blank"}
+
+Contributor to an open-source R package supporting education finance data analysis. The package facilitates accessing, processing, and visualizing longitudinal K-12 finance data to inform policy and research. I collaborated on development, documentation, and testing to make education finance data more accessible to researchers and policymakers.
+
+## Beliefs Shape Reality - Parental Equity Beliefs Study {#beliefs}
+
+Structural equation modeling examining the relationship between parental equity beliefs and academic achievement. This research explores how parents' beliefs about educational equity influence student outcomes and investigates potential mechanisms through which these beliefs shape children's educational experiences.
+
+## San Francisco School Closure Scenario Analysis {#sfusd}
+
+Built a scenario generation algorithm evaluating 400+ viable school closure scenarios for San Francisco Unified School District. Developed equity-focused school quality indicators uncorrelated with historical inequities to help the district make data-informed decisions that prioritize student outcomes and minimize harm to vulnerable communities.
+
+## Gentrification & Educational Outcomes in Detroit {#gentrification}
+
+Modified the Pearman & Greene (2022) model to examine city-level impacts of gentrification on educational outcomes in Detroit. This analysis explores how neighborhood change affects school performance, student mobility, and educational opportunities in urban contexts.
+
+## Duolingo User Persistence Prediction {#duolingo}
+
+Semi-supervised learning approach to predict user retention based on engagement patterns in language learning. Analyzed user behavior data to identify factors associated with long-term persistence and provide insights for improving user engagement and learning outcomes.

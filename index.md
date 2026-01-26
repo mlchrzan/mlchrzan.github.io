@@ -1,31 +1,31 @@
 ---
-title: "EDS Program Portfolio"
+title: "Michael Leon Chrzan"
 layout: splash
-date: 2024-04-17
+date: 2026-01-26
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/images/coffee.jpg
-excerpt: "My doctoral journey in linguistics at Cornell University involves rigorous research, deep exploration, and scholarly contributions to the field."
+excerpt: "Data Scientist bridging education practice, policy, and data science using machine learning and causal inference to improve K–12 education."
 intro: 
-  - excerpt: 'As a doctoral student in Linguistics at Cornell University, I delve into complex areas such as syntax, phonology, morphology, semantics, pragmatics, historical linguistics, sociolinguistics, psycholinguistics, computational linguistics, corpus linguistics, typology, laboratory research, and fieldwork.'
+  - excerpt: 'I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.'
 feature_row:
   - image_path: /assets/images/feat1.jpg
-    title: "History Collaborative"
-    excerpt: "Immersive VR tours recreating historical events, locations, and periods."
-    url: "projects#history"
+    title: "School Closure Prediction"
+    excerpt: "Machine learning models predicting large-scale school closures using 18 years of national U.S. data"
+    url: "projects#closures"
     btn_label: "Learn More"
     btn_class: "btn--primary"
   - image_path: /assets/images/feat2.jpg
-    title: "Finance Initiative"
-    excerpt: "Personal finance assistant offering budgeting, tracking, and recommendations"
-    url: "projects#finance"
+    title: "Equity in Education AI"
+    excerpt: "NLP and topic modeling analyzing racial differences in community feedback on school policies"
+    url: "projects#equity"
     btn_label: "Learn More"
     btn_class: "btn--primary"
   - image_path: /assets/images/feat3.jpg
-    title: "Smart Home Venture"
-    excerpt: "Remote control, automation, and voice commands for home appliances and devices"
-    url: "projects#smarthome"
+    title: "pairadigm Package"
+    excerpt: "Python library for creating high-quality measurement scales from text using LLMs"
+    url: "projects#pairadigm"
     btn_label: "Learn More"
     btn_class: "btn--primary"
 feature_row_left:

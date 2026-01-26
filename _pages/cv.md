@@ -5,11 +5,14 @@ title: "CV"
 # https://github.com/mmistakes/minimal-mistakes/issues/2361 embedding a pdf directly
 ---
 
-Below is my Curriculum Vitae. For in page display and also available to download.
+Below is my Curriculum Vitae, available for viewing and download.
 
-To highlight, education and career and internship items include.
+Highlights include:
+- M.S. in Education Data Science from Stanford University (GPA: 4.1, Dean's Fellowship)
+- Data Scientist at Center for Educational Data Science and Innovation (EDSI)
+- Former Math Master Teacher with 10+ years in K–12 education
+- Published research on school closures, equity, and machine learning in education
+- Technical expertise in Python, R, Machine Learning, NLP, and Causal Inference
 
-Enjoy reading the below cv, and look forward to getting in contact with you.
-
-<embed src="{{site.baseurl}}/assets/cv/sample-cv.pdf" type="application/pdf" style="height: 800px;" />
+<embed src="{{site.baseurl}}/assets/cv/Chrzan_CV_07232025.pdf" type="application/pdf" style="height: 800px;" />
 
