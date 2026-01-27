@@ -2,7 +2,7 @@
 title: "Michael Leon Chrzan"
 layout: splash
 date: 2026-01-26
-permalink: /home/
+permalink: /
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
