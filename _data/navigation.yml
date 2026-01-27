@@ -11,7 +11,9 @@ main:
     url: /projects/
   - title: "News"
     url: /news/
-  - title: "Posts"
-    url: /posts/
+  - title: "Let's Work Together"
+    url: /consulting/
   - title: "Contact"
     url: /contact/
+  - title: "Posts"
+    url: /posts/
