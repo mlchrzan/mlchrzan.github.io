@@ -10,24 +10,25 @@ excerpt: "Data Scientist bridging education practice, policy, and data science u
 intro: 
   - excerpt: 'I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.'
 feature_row:
-  - image_path: /assets/images/feat1.jpg
-    title: "School Closure Prediction"
+  - image_path: /assets/images/closure.png
+    title: "School Closure Research"
     excerpt: "Machine learning models predicting large-scale school closures using 18 years of national U.S. data"
     url: "projects#closures"
     btn_label: "Learn More"
     btn_class: "btn--primary"
-  - image_path: /assets/images/feat2.jpg
-    title: "Equity in Education AI"
+  - image_path: /assets/images/race_topic_model.jpg
+    title: "Equity in Education"
     excerpt: "NLP and topic modeling analyzing racial differences in community feedback on school policies"
     url: "projects#equity"
     btn_label: "Learn More"
     btn_class: "btn--primary"
-  - image_path: /assets/images/feat3.jpg
+  - image_path: /assets/images/pairadigm logo.png
     title: "pairadigm Package"
     excerpt: "Python library for creating high-quality measurement scales from text using LLMs"
     url: "projects#pairadigm"
     btn_label: "Learn More"
     btn_class: "btn--primary"
+
 feature_row_left:
   - image_path: /assets/splash/feat1-1.jpg
     title: "Left aligned placeholder 1"
