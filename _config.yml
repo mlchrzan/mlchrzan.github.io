@@ -22,7 +22,6 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-include-cache
-  - jekyll-redirect-from
 
 author:
   name   : "Michael Leon Chrzan"
