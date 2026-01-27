@@ -9,7 +9,7 @@ My research currently spans three main areas: understanding the complex dynamics
 
 Examining the equity implications and policy trade-offs in school closure decisions through simulation modeling, machine learning prediction, and natural language processing of community feedback. This work helps district leaders make more informed, equitable closure decisions by revealing hidden trade-offs and providing early warning systems.
 
-## [Classroom Dynamics Research](/projects/classroom-dynamics/)
+## [Classroom Dynamics Research](/projects/class-dynamics/)
 
 Using observational data and advanced statistical methods to analyze classroom interactions, instructional practices, and their effects on student outcomes. This research aims to identify effective teaching strategies and inform professional development for educators.
 
