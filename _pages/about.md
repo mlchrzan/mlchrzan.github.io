@@ -1,5 +1,4 @@
 ---
-# permalink: /about/
 permalink: /
 title: "About"
 ---
