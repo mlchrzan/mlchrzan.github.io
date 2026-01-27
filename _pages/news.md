@@ -7,7 +7,7 @@ title: "News"
 
 Excited to present "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences" at the Association for Education Finance and Policy (AEFP) conference with co-author Francis A. Pearman, II.
 
-## January 2026
+## July 2025
 
 Published working paper: ["Deeper Roots Before the Storm: Utilizing Machine Learning to Alert School Districts of Permanent School Closures"](https://doi.org/10.26300/qpvx-jv29) with Francis A. Pearman, II and Benjamin W. Domingue (EdWorkingPaper: 25-1210, Annenberg Institute at Brown University).
 

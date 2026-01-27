@@ -1,5 +1,6 @@
 ---
-permalink: /about/
+# permalink: /about/
+permalink: /
 title: "About"
 ---
 

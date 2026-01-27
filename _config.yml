@@ -51,9 +51,6 @@ footer:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/mlchrzan/"
 
-# Set the About page as the homepage
-homepage: /about/
-
 defaults:
   # _posts
   - scope:
