@@ -3,8 +3,6 @@ permalink: /projects/school-closures/
 title: "School Closure Research"
 ---
 
-## School Closure Research
-
 **Conference Presentation:** Association for Education Finance and Policy (AEFP), March 2026 - "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"
 
 School closures are often justified through seemingly neutral criteria such as enrollment or performance, but these metrics can unintentionally deepen educational disparities. This study uses a large urban district's administrative data to simulate 4,320 closure scenarios, systematically varying six policy design principles, including enrollment, seat utilization, building quality, academic performance, disproportionality safeguards, and ordering of schools considered. By comparing the equity, fiscal, and operational outcomes of each scenario, we reveal three key findings: 

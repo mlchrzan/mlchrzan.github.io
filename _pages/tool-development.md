@@ -3,8 +3,6 @@ permalink: /projects/tool-development/
 title: "Tool Development"
 ---
 
-## Tool Development
-
 **Package:** [pairadigm - Python Package for Text Measurement](https://github.com/mlchrzan/pairadigm){:target="_blank"}
 
 Author of a Python library designed to streamline the creation of high-quality, continuous measurement scales from text using Large Language Models (LLMs). The package enables researchers and practitioners to develop robust measurement instruments for analyzing text data at scale, with applications in education research, social science, and beyond.

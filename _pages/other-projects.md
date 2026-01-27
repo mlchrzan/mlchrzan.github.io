@@ -3,8 +3,6 @@ permalink: /projects/other-projects/
 title: "Other Projects"
 ---
 
-## Other Projects
-
 ### Beliefs Shape Reality - Parental Equity Beliefs Study {#beliefs}
 
 Structural equation modeling examining the relationship between parental equity beliefs and academic achievement. This research explores how parents' beliefs about educational equity influence student outcomes and investigates potential mechanisms through which these beliefs shape children's educational experiences.

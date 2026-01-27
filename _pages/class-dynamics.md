@@ -1,8 +1,6 @@
 ---
-permalink: /projects/class-dyanmics/
+permalink: /projects/class-dynamics/
 title: "Classroom Dynamics Research"
 ---
-
-## Classroom Dynamics Research
 
 (coming soon!)
