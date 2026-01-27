@@ -3,7 +3,6 @@ permalink: /projects/
 title: "Projects"
 ---
 
-<a id="equity"></a>
 ## School Closure Research {#closures}
 
 **Conference Presentation:** Association for Education Finance and Policy (AEFP), March 2026 - "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"
@@ -12,6 +11,7 @@ title: "Projects"
 
 Developed and evaluated LSTM, XGBoost, and ensemble models to predict large-scale school closures using 18 years of national U.S. school-level data. This research provides early warning systems for school districts and explores the underlying factors that contribute to permanent school closures. The work merges multiple administrative datasets for predictive modeling and policy simulation, helping districts make proactive rather than reactive decisions.
 
+<a id="equity"></a>
 **Paper (upcoming):**: "No Schools Should Be Closed" - NLP Analysis of Community Feedback
 
 Utilized natural language processing and topic modeling to analyze racial differences in community feedback about school closure metrics. This project examines how different communities respond to school closure proposals and identifies patterns in concerns and priorities across racial lines. The analysis provides insights into how districts can better engage communities and address equity concerns in closure decisions.
