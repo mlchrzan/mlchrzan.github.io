@@ -3,7 +3,7 @@ permalink: /projects/
 title: "Projects"
 ---
 
-## School Closure Research {#closures}
+## School Closure Research {#closures} {#equity}
 
 **Conference Presentation:** Association for Education Finance and Policy (AEFP), March 2026 - "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"
 
@@ -11,15 +11,13 @@ title: "Projects"
 
 Developed and evaluated LSTM, XGBoost, and ensemble models to predict large-scale school closures using 18 years of national U.S. school-level data. This research provides early warning systems for school districts and explores the underlying factors that contribute to permanent school closures. The work merges multiple administrative datasets for predictive modeling and policy simulation, helping districts make proactive rather than reactive decisions.
 
-## {#equity}
-**Paper (upcoming):**: "No Schools Should Be Closed" - NLP Analysis of Community Feedback {#equity}
+**Paper (upcoming):**: "No Schools Should Be Closed" - NLP Analysis of Community Feedback
 
 Utilized natural language processing and topic modeling to analyze racial differences in community feedback about school closure metrics. This project examines how different communities respond to school closure proposals and identifies patterns in concerns and priorities across racial lines. The analysis provides insights into how districts can better engage communities and address equity concerns in closure decisions.
 
-## Tool Development 
+## Tool Development {#pairadigm}
 
-## {#pairadigm}
-**Package:** [pairadigm - Python Package for Text Measurement](https://github.com/mlchrzan/pairadigm){:target="_blank"} {#pairadigm}
+**Package:** [pairadigm - Python Package for Text Measurement](https://github.com/mlchrzan/pairadigm){:target="_blank"}
 
 Author of a Python library designed to streamline the creation of high-quality, continuous measurement scales from text using Large Language Models (LLMs). The package enables researchers and practitioners to develop robust measurement instruments for analyzing text data at scale, with applications in education research, social science, and beyond.
 
