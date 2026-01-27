@@ -6,12 +6,11 @@ permalink: /
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
-  overlay_image: /assets/images/balance.jpeg
+  overlay_image: /assets/images/hero shot 2.jpg
 excerpt: "Data Scientist bridging education practice, policy, and data science using machine learning and causal inference to improve K–12 education."
 
 intro: 
-  - image_path: /assets/images/bio-photo.jpg
-    excerpt: 'Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.'
+  - excerpt: 'Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.'
 
 feature_row:
   - image_path: /assets/images/closure.png
