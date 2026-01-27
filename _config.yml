@@ -72,10 +72,3 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # Homepage
-  - scope:
-      path: "_pages/about.md"
-    values:
-      layout: single
-      author_profile: true
-      permalink: /
