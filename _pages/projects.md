@@ -3,7 +3,8 @@ permalink: /projects/
 title: "Projects"
 ---
 
-## School Closure Research {#closures} {#equity}
+<a id="equity"></a>
+## School Closure Research {#closures}
 
 **Conference Presentation:** Association for Education Finance and Policy (AEFP), March 2026 - "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"
 
