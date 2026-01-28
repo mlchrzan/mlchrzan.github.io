@@ -8,10 +8,11 @@ header:
   overlay_filter: "0.5"
   overlay_image: /assets/images/hero shot 2.jpg
 excerpt: "Data Scientist bridging education practice, policy, and data science using machine learning and causal inference to improve K–12 education."
+quote: "'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero"
 
 intro: 
   intro: 
-  - excerpt: "'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero <br><br> Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.</p>"
+  - excerpt: "Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application."
 
 feature_row:
   - image_path: /assets/images/closure.png
@@ -55,6 +56,8 @@ feature_row_center:
     btn_label: "Read More"
     btn_class: "btn--primary"
 ---
+
+{% if page.quote %}<p class="quote">{{ page.quote }}</p>{% endif %}
 
 {% include feature_row id="intro" type="center" %}
 
