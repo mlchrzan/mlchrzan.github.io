@@ -11,7 +11,6 @@ excerpt: "Data Scientist bridging education practice, policy, and data science u
 quote: "'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero"
 
 intro: 
-  intro: 
   - excerpt: "Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application."
 
 feature_row:
