@@ -4,6 +4,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Michael Leon Chrzan is a Data Scientist at EDSI specializing in education policy, machine learning, and causal inference. Former Math Master Teacher with 10+ years in K-12 education, Stanford Education Data Science graduate, and researcher focused on AI for equity, school closure modeling, and evidence-based educational improvement.
 #baseurl: /
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
+favicon: /assets/images/favicon.png
 remote_theme: mmistakes/minimal-mistakes
 #https://mmistakes.github.io/minimal-mistakes/docs/configuration/#skin
 #minimal_mistakes_skin: "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
@@ -31,27 +32,32 @@ author:
     - label: "Faculty Profile"
       icon: "fas fa-fw fa-link"
       url: "https://education.umd.edu/directory/michael-chrzan"
-    - label: "Bluesky"
-      icon: "fab fa-fw fa-bluesky"
-      url: "https://bsky.app/profile/thechrzanone.bsky.social"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/mlchrzan"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/mlchrzan/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/mlchrzan"
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-bluesky"
+      url: "https://bsky.app/profile/thechrzanone.bsky.social"
+    
+    
 
 footer:
   links:
-    - label: "Bluesky"
-      icon: "fab fa-fw fa-bluesky"
-      url: "https://bsky.app/profile/thechrzanone.bsky.social"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/mlchrzan"
+    - label: "Faculty Profile"
+      icon: "fas fa-fw fa-link"
+      url: "https://education.umd.edu/directory/michael-chrzan"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/mlchrzan/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/mlchrzan"
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-bluesky"
+      url: "https://bsky.app/profile/thechrzanone.bsky.social"
 
 defaults:
   # _posts
