@@ -4,7 +4,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Michael Leon Chrzan is a Data Scientist at EDSI specializing in education policy, machine learning, and causal inference. Former Math Master Teacher with 10+ years in K-12 education, Stanford Education Data Science graduate, and researcher focused on AI for equity, school closure modeling, and evidence-based educational improvement.
 #baseurl: /
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-favicon: /assets/images/favicon.png
+# favicon: /assets/images/favicon.png
 remote_theme: mmistakes/minimal-mistakes
 #https://mmistakes.github.io/minimal-mistakes/docs/configuration/#skin
 #minimal_mistakes_skin: "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"

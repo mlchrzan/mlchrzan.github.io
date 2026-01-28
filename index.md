@@ -10,7 +10,7 @@ header:
 excerpt: "Data Scientist bridging education practice, policy, and data science using machine learning and causal inference to improve K–12 education."
 
 intro: 
-  - excerpt: "<p><em>'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero</em></p><p>Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.</p>"
+  - excerpt: "<p><em>'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero</em></p><p>Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application. You can see my featured work below, learn more about me on the About page or check out more of my projects. If you're looking for someone to help you or your organization make sense of your data, see my 'Let's Work Together' page for more info.</p><p>Thanks for visiting!</p>"
 
 feature_row:
   - image_path: /assets/images/closure.png
