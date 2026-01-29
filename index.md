@@ -16,19 +16,19 @@ feature_row:
   - image_path: /assets/images/closure.png
     title: "School Closure Research"
     excerpt: "Machine learning models predicting large-scale school closures using 18 years of national U.S. data"
-    url: "projects#closures"
+    url: "/projects/school-closures/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
   - image_path: /assets/images/race_topic_model.jpg
     title: "Equity in Education"
     excerpt: "NLP and topic modeling analyzing racial differences in community feedback on school policies"
-    url: "projects#equity"
+    url: "/projects/class-dynamics/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
   - image_path: /assets/images/pairadigm logo.png
     title: "pairadigm Package"
     excerpt: "Python library for creating high-quality measurement scales from text using LLMs"
-    url: "projects#pairadigm"
+    url: "/projects/tool-development/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
 
