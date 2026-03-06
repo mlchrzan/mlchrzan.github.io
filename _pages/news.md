@@ -3,6 +3,10 @@ permalink: /news/
 title: "News"
 ---
 
+## May 2026
+
+I'll be returing to The Farm to present two projects at the Stanford Education Data Science Conference this May. The accepted works - "The Lanugage of Closure" and "Multimodal Speaker ID in Classroom Environments" - are detailed in my Projects section.
+
 ## March 2026
 
 Excited to present "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences" at the Association for Education Finance and Policy (AEFP) conference with co-author Francis A. Pearman, II.
