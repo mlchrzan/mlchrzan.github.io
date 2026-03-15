@@ -26,7 +26,7 @@ plugins:
 
 author:
   name   : "Michael Leon Chrzan"
-  avatar : "/assets/images/hero shot (crop).jpg"
+  avatar : "/assets/images/hero shot (crop).jpeg"
   bio    : "Data Scientist bridging K12 education practice, policy, and advanced analytics through machine learning, causal inference, and NLP to drive educational equity and evidence-based improvement at scale."
   links:
     - label: "LinkedIn"
