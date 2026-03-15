@@ -26,12 +26,9 @@ plugins:
 
 author:
   name   : "Michael Leon Chrzan"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/hero shot.jpg"
   bio    : "Data Scientist bridging K12 education practice, policy, and advanced analytics through machine learning, causal inference, and NLP to drive educational equity and evidence-based improvement at scale."
   links:
-    - label: "Faculty Profile"
-      icon: "fas fa-fw fa-link"
-      url: "https://education.umd.edu/directory/michael-chrzan"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/mlchrzan/"
@@ -41,6 +38,9 @@ author:
     - label: "Bluesky"
       icon: "fab fa-fw fa-bluesky"
       url: "https://bsky.app/profile/thechrzanone.bsky.social"
+    - label: "Faculty Profile"
+      icon: "fas fa-fw fa-link"
+      url: "https://education.umd.edu/directory/michael-chrzan"
     
     
 

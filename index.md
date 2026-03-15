@@ -10,18 +10,18 @@ header:
 excerpt: "Data Scientist bridging education practice, policy, and data science using machine learning and causal inference to improve K–12 education."
 
 intro: 
-  - excerpt: "<p><em>'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero</em></p><p>Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.</p><p>You can see my featured work below, learn more about me on the About page or check out more of my projects. If you're looking for someone to help you or your organization make sense of your data, see my 'Let's Work Together' page for more info.</p><p>Thanks for visiting!</p>"
+  - excerpt: "<p><em>'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero</em></p><p>Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.</p><p>You can see some of my featured work below, learn more about me on the About page, or check out more of my projects. If you're looking for someone to help you or your organization make sense of your data, see my 'Let's Work Together' page for more info.</p><p>Thanks for visiting!</p>"
 
 feature_row:
-  - image_path: /assets/images/closure.png
+  - image_path: /assets/images/deeper roots.png
     title: "School Closure Research"
-    excerpt: "Machine learning models predicting large-scale school closures using 18 years of national U.S. data"
+    excerpt: "Can machine learning models predict large-scale school closures using 18 years of national U.S. data?"
     url: "/projects/school-closures/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
-  - image_path: /assets/images/race_topic_model.jpg
+  - image_path: /assets/images/lang_closure.jpg
     title: "Equity in Education"
-    excerpt: "NLP and topic modeling analyzing racial differences in community feedback on school policies"
+    excerpt: "NLP and topic modeling analysis reveal racial differences in community feedback on school closure policies."
     url: "/projects/class-dynamics/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
