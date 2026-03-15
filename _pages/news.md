@@ -5,11 +5,17 @@ title: "News"
 
 ## May 2026
 
-I'll be returing to The Farm to present two projects at the Stanford Education Data Science Conference this May. The accepted works - "The Lanugage of Closure" and "Multimodal Speaker ID in Classroom Environments" - are detailed in my Projects section.
+I'll be returing to The Farm to present two projects at the Stanford Education Data Science Conference this May. The accepted works - "The Lanugage of Closure" and "Multimodal Speaker ID in Classroom Environments" - are detailed in my Projects section. ["The Language of Closure"](https://edworkingpapers.com/ai26-1420) has been posted as an EdWorkingPaper preprint as well.
 
 ## March 2026
 
-Excited to present "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences" at the Association for Education Finance and Policy (AEFP) conference with co-author Francis A. Pearman, II.
+March has been a big month! 
+
+### New EdWorkingPaper!
+I've published a new working paper, ["The Language of Closure: Examining Racial Differences in How A Community Discusses School Closure Metrics"](https://edworkingpapers.com/ai26-1420), available on EdWorkingPapers. In the paper, we examine to what extent race related to community members feedback for a large urban school district's closure metric decision process. Using BERTopic, a neural topic modeling approach, we analyzed 4,159 suggestions from 2,006 community members and identified 14 coherent topics that capture community priorities. We found significant difference in some topics' prevalence by race. Furthermore, when we examined the topic outliers we found that White respondents were significantly more likely to provide suggestions that fell outside of community-wide themes. We discuss in the paper some implications for our partner district as well as other districts engaging in similar closure work. 
+
+### AEFP 2026
+I'm excited to present ["A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"](https://www.canva.com/design/DAHAAS7qld0/DvMIACCMj0_yHAHS5Caw9Q/edit?utm_content=DAHAAS7qld0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) at the Association for Education Finance and Policy (AEFP) conference, a new paper examining a policy sandbox approach for examining school closure policies written with my co-author and advisor Dr. Francis A. Pearman, II at Stanford University.
 
 I'm also honored to be chairing a session at the conference. “LLMs for Qualitative Coding and Measure Development” featuring work from researchers at Brown, Stanford (Go Trees!), UT-San Antonio, and the University of Michigan (Go Blue!). 
 

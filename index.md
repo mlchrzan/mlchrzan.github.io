@@ -14,13 +14,13 @@ intro:
 
 feature_row:
   - image_path: /assets/images/deeper roots.png
-    title: "School Closure Research"
+    title: "Predicting Mass Closures"
     excerpt: "Can machine learning models predict large-scale school closures using 18 years of national U.S. data?"
     url: "/projects/school-closures/"
     btn_label: "Learn More"
     btn_class: "btn--primary"
-  - image_path: /assets/images/lang_closure.jpg
-    title: "Equity in Education"
+  - image_path: /assets/images/lang_closure.png
+    title: "Examining Feedback at Scale"
     excerpt: "NLP and topic modeling analysis reveal racial differences in community feedback on school closure policies."
     url: "/projects/class-dynamics/"
     btn_label: "Learn More"
