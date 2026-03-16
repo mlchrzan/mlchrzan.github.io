@@ -35,6 +35,9 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/mlchrzan"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0009-0004-0957-3857"
     - label: "Bluesky"
       icon: "fab fa-fw fa-bluesky"
       url: "https://bsky.app/profile/thechrzanone.bsky.social"
@@ -46,18 +49,21 @@ author:
 
 footer:
   links:
-    - label: "Faculty Profile"
-      icon: "fas fa-fw fa-link"
-      url: "https://education.umd.edu/directory/michael-chrzan"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/mlchrzan/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/mlchrzan"
+    - label: "ORCID"
+      icon: "fab fa-fw fa-orcid"
+      url: "https://orcid.org/0009-0004-0957-3857"
     - label: "Bluesky"
       icon: "fab fa-fw fa-bluesky"
       url: "https://bsky.app/profile/thechrzanone.bsky.social"
+    - label: "Faculty Profile"
+      icon: "fas fa-fw fa-link"
+      url: "https://education.umd.edu/directory/michael-chrzan"
 
 defaults:
   # _posts

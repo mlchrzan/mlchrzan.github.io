@@ -41,6 +41,12 @@ Started position as Data Scientist at the Center for Educational Data Science an
 
 Presenting "Foregrounding equity in school closures, mergers, and co-locations" at the American Educational Research Association (AERA) Annual Meeting in Denver with co-authors Khanna, R., Pearman, F. A., Wentworth, L. P., Kim, M., & Lau-Smith, M.
 
+## March 2025
+
+Two of my dear friends from Stanford and I were featured on an EdTech Insiders episode, [The Promise and Perils of AI in Education](https://open.spotify.com/episode/3TGBRcA9IXlFxKpdkXIZrq), where we got to discuss our current work in our program. Check it out below! 
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/3TGBRcA9IXlFxKpdkXIZrq?utm_source=generator&t=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
 ## September 2024
 
 Completed data science contract work with San Francisco Unified School District, developing scenario generation algorithm evaluating 400+ viable school closure scenarios with equity-focused indicators.

@@ -15,5 +15,5 @@ Highlights include:
 - Published research on school closures, equity, and machine learning in education
 - Technical expertise in Python, R, Machine Learning, NLP, and Causal Inference
 
-<embed src="{{site.baseurl}}/assets/cv/Chrzan_CV_03042026.pdf" type="application/pdf" style="height: 800px;" />
+<embed src="{{site.baseurl}}/assets/cv/Chrzan_CV_03-12-2026.pdf" type="application/pdf" style="height: 800px;" />
 
