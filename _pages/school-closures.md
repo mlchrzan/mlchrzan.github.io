@@ -19,6 +19,8 @@ School closures are often justified through seemingly neutral criteria such as e
 
 This work contributes to the field by showing how simulation can equip district leaders to anticipate the trade-offs embedded in closure decisions, moving policy design from reactive justification to proactive fairness.
 
+You can view the preprint of the paper here while I wait for it to be posted to EdWorkingPapers here: [Download the paper](../assets/papers/sim_closure_scenarios.pdf) 
+
 **Paper (preprint):** [Deeper Roots Before the Storm: Utilizing Machine Learning to Alert School Districts of Permanent School Closures](https://doi.org/10.26300/qpvx-jv29){:target="_blank"}
 
 Developed and evaluated LSTM, XGBoost, and ensemble models to predict large-scale school closures using 18 years of national U.S. school-level data. This research provides early warning systems for school districts and explores the underlying factors that contribute to permanent school closures. The work merges multiple administrative datasets for predictive modeling and policy simulation, helping districts make proactive rather than reactive decisions.
