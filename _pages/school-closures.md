@@ -11,15 +11,15 @@ citation: Chrzan, Michael L., and Francis A. Pearman. (2026). The Language of Cl
 
 **Conference Presentation:** Association for Education Finance and Policy (AEFP), March 2026 - "A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"
 
-School closures are often justified through seemingly neutral criteria such as enrollment or performance, but these metrics can unintentionally deepen educational disparities. This study uses a large urban district's administrative data to simulate 4,320 closure scenarios, systematically varying six policy design principles, including enrollment, seat utilization, building quality, academic performance, disproportionality safeguards, and ordering of schools considered. By comparing the equity, fiscal, and operational outcomes of each scenario, we reveal three key findings: 
+*Preprint now available!* You can view the preprint of the paper on EdWorkingPapers here: [Download the paper](https://edworkingpapers.com/ai26-1440).
+
+School closures are often justified through seemingly neutral criteria such as enrollment or performance, but these metrics can unintentionally deepen educational disparities. This study uses a large urban district's administrative data to simulate 5,040 closure scenarios, systematically varying six policy design principles, including enrollment, seat utilization, building quality, academic performance, disproportionality safeguards, and ordering of schools considered. By comparing the equity, fiscal, and operational outcomes of each scenario, we reveal three key findings: 
 
 1. safeguards explicitly designed to prevent disproportionality improve fairness but reduce cost savings and seat reductions; 
 2. common criteria like enrollment do little to advance either efficiency or equity; and 
 3. the order in which schools are evaluated is a surprisingly powerful policy lever. 
 
-This work contributes to the field by showing how simulation can equip district leaders to anticipate the trade-offs embedded in closure decisions, moving policy design from reactive justification to proactive fairness.
-
-You can view the preprint of the paper here while I wait for it to be posted to EdWorkingPapers here: [Download the paper](../assets/papers/sim_closure_scenarios.pdf) 
+This work contributes to the field by showing how simulation can equip district leaders to anticipate the trade-offs embedded in closure decisions, moving policy design from reactive justification to proactive fairness. 
 
 **Paper (preprint):** [Deeper Roots Before the Storm: Utilizing Machine Learning to Alert School Districts of Permanent School Closures](https://doi.org/10.26300/qpvx-jv29){:target="_blank"}
 
