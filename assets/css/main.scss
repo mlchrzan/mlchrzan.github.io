@@ -1,0 +1,127 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+// Set typography overrides
+$sans-serif: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$serif: 'Lora', Georgia, Times, serif;
+
+// Import minimal-mistakes skin and main sass
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+// --- Visual Polish Styles ---
+
+// Smooth scroll
+html {
+  scroll-behavior: smooth;
+}
+
+// Modern navigation header with glassmorphism on desktop
+.masthead {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+// Navigation links styling
+.masthead__menu-item {
+  font-family: $sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  a {
+    transition: color 0.2s ease-in-out;
+    &:hover {
+      color: #0076ff !important;
+    }
+  }
+}
+
+// Buttons visual polish
+.btn {
+  font-family: $sans-serif;
+  font-weight: 600;
+  border-radius: 8px !important;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  }
+}
+
+// Index Page Feature Row & Card styling
+.feature__item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+    border-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .feature__item-teaser {
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    img {
+      transition: transform 0.5s ease;
+    }
+  }
+
+  &:hover .feature__item-teaser img {
+    transform: scale(1.03);
+  }
+
+  .archive__item-title {
+    font-family: $sans-serif;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  
+  p {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.6;
+  }
+}
+
+// Author Sidebar visual polish
+.sidebar {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  padding: 15px;
+  border: 1px solid rgba(0, 0, 0, 0.02);
+  
+  .author__avatar img {
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    
+    &:hover {
+      transform: scale(1.03);
+    }
+  }
+  
+  .author__name {
+    font-family: $sans-serif;
+    font-weight: 700;
+  }
+  
+  .author__bio {
+    font-size: 0.9em;
+    color: #444;
+  }
+}
