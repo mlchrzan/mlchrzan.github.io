@@ -19,9 +19,14 @@ html {
 }
 
 // Modern navigation header with glassmorphism on desktop
+.masthead,
+.masthead__inner-row,
+.masthead__menu {
+  background-color: #ffffff !important;
+}
+
 .masthead {
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  background-color: #ffffff !important;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   position: sticky;
