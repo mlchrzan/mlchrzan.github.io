@@ -5,6 +5,7 @@
 // Set typography overrides
 $sans-serif: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 $serif: 'Lora', Georgia, Times, serif;
+$masthead-background: #ffffff;
 
 // Import minimal-mistakes skin and main sass
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
@@ -20,7 +21,7 @@ html {
 // Modern navigation header with glassmorphism on desktop
 .masthead {
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  background-color: rgba(255, 255, 255, 0.85);
+  background-color: #ffffff !important;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   position: sticky;
