@@ -20,8 +20,10 @@ html {
 
 // Modern navigation header with glassmorphism on desktop
 .masthead,
-.masthead__inner-row,
-.masthead__menu {
+.masthead__inner-wrap,
+.masthead__menu,
+.greedy-nav,
+.greedy-nav .hidden-links {
   background-color: #ffffff !important;
 }
 
@@ -40,8 +42,10 @@ html {
   font-family: $sans-serif;
   font-weight: 600;
   letter-spacing: -0.2px;
+
   a {
     transition: color 0.2s ease-in-out;
+
     &:hover {
       color: #0076ff !important;
     }
@@ -54,11 +58,11 @@ html {
   font-weight: 600;
   border-radius: 8px !important;
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.04);
-  
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+
   &:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
   }
 }
 
@@ -68,9 +72,9 @@ html {
   border-radius: 12px;
   padding: 20px;
   border: 1px solid rgba(0, 0, 0, 0.05);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  
+
   &:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
@@ -81,6 +85,7 @@ html {
     border-radius: 8px;
     overflow: hidden;
     margin-bottom: 15px;
+
     img {
       transition: transform 0.5s ease;
     }
@@ -96,7 +101,7 @@ html {
     margin-top: 0;
     margin-bottom: 10px;
   }
-  
+
   p {
     font-size: 0.95em;
     color: #555;
@@ -110,22 +115,22 @@ html {
   background: rgba(255, 255, 255, 0.5);
   padding: 15px;
   border: 1px solid rgba(0, 0, 0, 0.02);
-  
+
   .author__avatar img {
     border-radius: 50%;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease;
-    
+
     &:hover {
       transform: scale(1.03);
     }
   }
-  
+
   .author__name {
     font-family: $sans-serif;
     font-weight: 700;
   }
-  
+
   .author__bio {
     font-size: 0.9em;
     color: #444;
