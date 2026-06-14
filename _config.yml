@@ -1,7 +1,7 @@
 title: MLC
 email: mlchrzan1@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Michael Leon Chrzan is a Data Scientist at EDSI specializing in education policy, machine learning, and causal inference. Former Math Master Teacher with 10+ years in K-12 education, Stanford Education Data Science graduate, and researcher focused on AI for equity, school closure modeling, and evidence-based educational improvement.
+  Michael Leon Chrzan is the Senior Data Scientist at EDSI specializing in education policy, machine learning, and causal inference. Former Math Master Teacher with 10+ years in K-12 education, Stanford Education Data Science graduate, and researcher focused on AI for equity, school closure modeling, and evidence-based educational improvement.
 #baseurl: /
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 # favicon: /assets/images/favicon.png
@@ -27,7 +27,7 @@ plugins:
 author:
   name   : "Michael Leon Chrzan"
   avatar : "/assets/images/hero shot (crop).jpeg"
-  bio    : "Data Scientist bridging K12 education practice, policy, and advanced analytics through machine learning, causal inference, and NLP to drive educational equity and evidence-based improvement at scale."
+  bio    : "Data Scientist bridging practice, policy, and advanced analytics through machine learning, causal inference, and NLP to drive equity and evidence-based improvement in education and beyond."
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"

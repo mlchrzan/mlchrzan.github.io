@@ -1,13 +1,13 @@
 ---
 title: "Michael Leon Chrzan"
 layout: splash
-date: 2026-01-26
+date: 2026-06-11
 permalink: /
 header:
   overlay_color: "#000"
   overlay_filter: "0.5"
   overlay_image: /assets/images/hero shot 2.jpg
-excerpt: "Data Scientist bridging education practice, policy, and data science using machine learning and causal inference to improve K–12 education."
+excerpt: "Data Scientist bridging practice, policy, and data science to improve K–12 education and society."
 
 intro: 
   - excerpt: "<p><em>'Wisdom is the principal thing; therefore get wisdom; and with all your getting, get understanding.' - Cicero</em></p><p>Hi! I am a Data Scientist at the Center for Educational Data Science and Innovation (EDSI) and recent Stanford graduate with over a decade of experience in education. My work leverages machine learning, predictive & causal inference, and natural language processing to tackle pressing challenges in K–12 education, with a focus on AI for equity, school closure modeling, and ethical AI application.</p><p>You can see some of my featured work below, learn more about me on the About page, or check out more of my projects. If you're looking for someone to help you or your organization make sense of your data, see my 'Let's Work Together' page for more info.</p><p>Thanks for visiting!</p>"

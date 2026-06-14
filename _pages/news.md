@@ -3,9 +3,39 @@ permalink: /news/
 title: "News"
 ---
 
+## July 2026
+I'm excited to share that I will be presenting as part of the  Society for Research on Educational Effectiveness (SREE) Research Methods Webinar Series: Focus on AI this month!
+
+On **July 14, 2026, at 11:00 AM ET**, I’ll be leading the 3rd webinar in the series: Introducing pairadigm: A Coding package for Measurement of Scalar Constructs Using Large Language Models.
+
+In the session, we'll go over pairadigm, a Python package I've been developing designed to leverage LLMs for pairwise text annotation and the scalar measurement of complex constructs. I'll share some of the history and literature inspiring the package and also demonstrate why paired comparisons are such an improvement for annotation, broadly, and how the package works. I'm also working on some updates that I hope to roll out in the session 😎
+
+Learn more and register [here](https://www.sree.org/ai-series26).
+
+![Research Method webinar series (4)](/assets/around_the_site/Copy of Research Method webinar series (4).webp)
+
+
+## June 2026
+This month, we're sharing our first public repo and resources from [EDSI](https://www.edsi.umd.edu/)! These are all related to my work on [pairadigm](/projects/tool-development/) and is the first full demonstration of the power of the pipeline the package enables.
+
+- **EmoPair (Dataset)**: An open-source textual affect dataset that updates the EmoBank corpus by reframing continuous Valence-Arousal-Dominance (VAD) measurement into a scalable, LLM-driven pairwise comparison framework, successfully increasing manual inter-rater reliability from ~0.58 up to 0.89. Available [on Github](https://github.com/EDSI-UMD-College-Park/EmoPair).
+
+- **Reward-EmoPair (Hugging Face Model)**: An open-source 355M-parameter RoBERTa-large reward model optimized with a multi-task pairwise decision framework to evaluate text-based emotional intensity, achieving high pairwise classification accuracies of 85.37% on Arousal and 77.03% on Dominance to significantly outperform legacy baselines. Available [on Hugging Face](https://huggingface.co/edsi-umd/Reward-EmoPair).
+
+- **PERT-EmoPair (Hugging Face Model)**: An open-source Prompted Emotion Regression Transformer (PERT) model fine-tuned on a RoBERTa-large encoder backbone. Leverages natural language cloze prompts to map input text directly onto continuous emotional scales. Available [on Hugging Face](https://huggingface.co/edsi-umd/PERT-EmoPair).
+
+![emopair radar](/assets/around_the_site/emopair_radar.png)
+
 ## May 2026
 
-I'll be returing to The Farm to present two projects at the Stanford Education Data Science Conference this May. The accepted works - "The Lanugage of Closure" and "Multimodal Speaker ID in Classroom Environments" - are detailed in my Projects section. ["The Language of Closure"](https://edworkingpapers.com/ai26-1420) has been posted as an EdWorkingPaper preprint as well.
+I got to return to The Farm to present two projects at the Stanford Education Data Science Conference this May! The accepted works - "The Language of Closure" and "Multimodal Speaker ID in Classroom Environments" - are detailed in my Projects section. "The Language of Closure" has been posted as an [EdWorkingPaper preprint](https://edworkingpapers.com/ai26-1420) as well. 
+
+It was great seeing so many friends and colleagues.
+
+<div style="display: flex; gap: 10px; justify-content: space-between; margin: 1.5em 0;">
+  <img src="{{ '/assets/images/events/00142-20260527%20EDS%20Conference.JPG' | relative_url }}" alt="EDS Conference Presentation 1" style="width: 49%; border-radius: 4px;">
+  <img src="{{ '/assets/images/events/00247-20260527%20EDS%20Conference.JPG' | relative_url }}" alt="EDS Conference Presentation 2" style="width: 49%; border-radius: 4px;">
+</div>
 
 ## March 2026
 
@@ -18,6 +48,8 @@ In the first paper, ["The Language of Closure: Examining Racial Differences in H
 
 The second is the paper I presented at AEFP 2026, ["A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"](https://edworkingpapers.com/ai26-1440). In this paper we worked with a large urban school district to help them optimize their school closure process for both fairness and efficiency and analyzed 7 closure policies across 5,040 simulated scenarios. We found that (1) equity safeguards materially improve proportionality, but they come with lower cost savings and fewer seats removed, (2) common closure criteria such as enrollment and academic performance are weak tools for achieving both efficiency and fairness (3) rank ordering matters a lot, the sequence used to evaluate schools can substantially change the final closure scenario and (4) there existed a composite ordering rule that combines academic, operational, and equity information performs best overall in meeting the district's goals.
 The code for the scenario generation algorithm is available in the [project repo](https://github.com/mlchrzan/sim-closure-scenarios).
+
+![AEFP Session Candid 2]({{ '/assets/images/self/events/aefp session candid 2.jpg' | relative_url }})
 
 ### AEFP 2026
 I'm excited to present ["A Sandbox for Hard Choices: Using Simulation to Explore School Closure Scenarios and Their Consequences"](https://www.canva.com/design/DAHAAS7qld0/DvMIACCMj0_yHAHS5Caw9Q/edit?utm_content=DAHAAS7qld0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) at the Association for Education Finance and Policy (AEFP) conference, a new paper examining a policy sandbox approach for examining school closure policies written with my co-author and advisor Dr. Francis A. Pearman, II at Stanford University.

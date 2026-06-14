@@ -1,22 +1,41 @@
 ---
 permalink: /projects/
 title: "Projects"
+classes: wide
+
+feature_row1:
+  - image_path: /assets/images/deeper roots.png
+    title: "School Closure Research"
+    excerpt: "Examining equity implications and policy trade-offs in school closure decisions through simulation modeling, machine learning, and natural language processing."
+    url: "/projects/school-closures/"
+    btn_label: "Explore Research"
+    btn_class: "btn--primary"
+  - image_path: /assets/images/classroom_dynamics.png
+    title: "Classroom Dynamics Research"
+    excerpt: "Using observational data, acoustic modeling, and LLM-based semantic context to analyze speaker identification and classroom participation."
+    url: "/projects/class-dynamics/"
+    btn_label: "Explore Research"
+    btn_class: "btn--primary"
+  - image_path: /assets/images/pairadigm logo.png
+    title: "Tool Development"
+    excerpt: "Creating open-source tools like the pairadigm Python package and edfinr R package to make advanced research methods more accessible."
+    url: "/projects/tool-development/"
+    btn_label: "Explore Tools"
+    btn_class: "btn--primary"
+
+feature_row2:
+
+  - image_path: /assets/images/other_projects.png
+    title: "Other Projects"
+    excerpt: "A collection of research projects examining parental equity beliefs, gentrification, scenario planning, and user learning persistence."
+    url: "/projects/other-projects/"
+    btn_label: "Explore Projects"
+    btn_class: "btn--primary"
 ---
 
-My research currently spans three main areas: understanding the complex dynamics of school closures, understanding classroom dynamics, and developing tools to advance education research. I also have older projects exploring various facets of educational equity and outcomes.
+My research currently spans three main areas: (1) understanding the complex processes of school closures, (2) understanding classroom dynamics, and (3) developing tools to advance research practice with LLMs. I also have older projects exploring various facets of educational equity and outcomes.
 
-## [School Closure Research](/projects/school-closures/)
+{% include feature_row id="feature_row1" %}
 
-Examining the equity implications and policy trade-offs in school closure decisions through simulation modeling, machine learning prediction, and natural language processing of community feedback. This work helps district leaders make more informed, equitable closure decisions by revealing hidden trade-offs and providing early warning systems.
+{% include feature_row id="feature_row2" %}
 
-## [Classroom Dynamics Research](/projects/class-dynamics/)
-
-Using observational data and advanced statistical methods to analyze classroom interactions, instructional practices, and their effects on student outcomes. This research aims to identify effective teaching strategies and inform professional development for educators.
-
-## [Tool Development](/projects/tool-development/)
-
-Creating open-source tools that make advanced research methods more accessible. This includes developing Python and R packages for text measurement using large language models and education finance data analysis.
-
-## [Other Projects](/projects/other-projects/)
-
-A collection of research projects examining parental equity beliefs, gentrification's impact on education, school closure scenario planning, and educational technology user engagement.
