@@ -3,4 +3,5 @@ vendor/
 .sass-cache/
 .jekyll-cache/
 _site/
-.DS_Store
+*.DS_Store
+assets/.DS_Store

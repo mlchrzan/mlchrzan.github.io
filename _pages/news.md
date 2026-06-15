@@ -16,6 +16,8 @@ Learn more and register [here](https://www.sree.org/ai-series26).
 
 
 ## June 2026
+
+### EmoPair
 This month, we're sharing our first public repo and resources from [EDSI](https://www.edsi.umd.edu/)! These are all related to my work on [pairadigm](/projects/tool-development/) and is the first full demonstration of the power of the pipeline the package enables.
 
 - **EmoPair (Dataset)**: An open-source textual affect dataset that updates the EmoBank corpus by reframing continuous Valence-Arousal-Dominance (VAD) measurement into a scalable, LLM-driven pairwise comparison framework, successfully increasing manual inter-rater reliability from ~0.58 up to 0.89. Available [on Github](https://github.com/EDSI-UMD-College-Park/EmoPair).
@@ -25,6 +27,10 @@ This month, we're sharing our first public repo and resources from [EDSI](https:
 - **PERT-EmoPair (Hugging Face Model)**: An open-source Prompted Emotion Regression Transformer (PERT) model fine-tuned on a RoBERTa-large encoder backbone. Leverages natural language cloze prompts to map input text directly onto continuous emotional scales. Available [on Hugging Face](https://huggingface.co/edsi-umd/PERT-EmoPair).
 
 ![emopair radar](/assets/around_the_site/emopair_radar.png)
+
+### New Preprint
+
+Our preprint for "Multimodal Speaker ID in Classroom Environments" has been posted to arXiv (my first arXiv post, momma I made it)! Check it out [here](https://arxiv.org/abs/2606.13712) and let me know what you think.
 
 ## May 2026
 
