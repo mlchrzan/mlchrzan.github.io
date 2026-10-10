@@ -24,7 +24,7 @@ feature_row1:
     btn_class: "btn--primary"
 
 feature_row2:
-  - image_path: /assets/images/pairadigm logo.png
+  - image_path: /assets/images/point vs pair.png
     title: "Measurement Research"
     excerpt: "Building scalable measures from text, including work on LLM-based pairwise comparisons for item difficulty and emotional affect."
     url: "/projects/measurement/"
