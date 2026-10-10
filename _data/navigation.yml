@@ -14,6 +14,8 @@ main:
         url: /projects/school-closures/
       - title: "Classroom Dynamics"
         url: /projects/class-dyanmics/
+      - title: "Measurement Research"
+        url: /projects/measurement/
       - title: "Tool Development"
         url: /projects/tool-development/
       - title: "Other Projects"

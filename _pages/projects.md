@@ -24,7 +24,12 @@ feature_row1:
     btn_class: "btn--primary"
 
 feature_row2:
-
+  - image_path: /assets/images/pairadigm logo.png
+    title: "Measurement Research"
+    excerpt: "Building scalable measures from text, including work on LLM-based pairwise comparisons for item difficulty and emotional affect."
+    url: "/projects/measurement/"
+    btn_label: "Explore Research"
+    btn_class: "btn--primary"
   - image_path: /assets/images/other_projects.png
     title: "Other Projects"
     excerpt: "A collection of research projects examining parental equity beliefs, gentrification, scenario planning, and user learning persistence."
@@ -33,7 +38,7 @@ feature_row2:
     btn_class: "btn--primary"
 ---
 
-My research currently spans three main areas: (1) understanding the complex processes of school closures, (2) understanding classroom dynamics, and (3) developing tools to advance research practice with LLMs. I also have older projects exploring various facets of educational equity and outcomes.
+My current work focuses on school closures, classroom dynamics, and tools that advance research practice with LLMs. I am also  growing a line of work in measurement, including scalable approaches to developing and validating text-based measures. Earlier projects explore other facets of educational equity and outcomes.
 
 {% include feature_row id="feature_row1" %}
 
