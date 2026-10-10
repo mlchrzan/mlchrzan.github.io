@@ -3,7 +3,7 @@ permalink: /news/
 title: "News"
 ---
 ## August 2026
-August has been a busy month as EDSI prepares processing our 2nd year of data collection and preparing for our third! That said, time was still found to share some exciting news and updates from the past month:
+August has been a busy month as EDSI prepares processing our 2nd year of data collection and preparing for our third! That said, time was still found to share some exciting news and updates from the past month.
 
 ### AIME-Con 2026
 Excited to share that I will be presenting 3 works at AIME-Con 2026 in Pittsburgh this October! The conference is a gathering of researchers, educators, and practitioners interested in the intersection of AI and measurement in education.
@@ -21,7 +21,9 @@ I had the pleasure of being interviewed by Keris Myrick on the Unapologetically 
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/2V7pjoSIwLOCZSON5Afhsk?utm_source=generator&si=5df718dcdb584efe" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 ### Maryland Association of Counties (MACo) 2026 Presentation
-This month I was invited to present at the Maryland Association of Counties (MACo) 2026 conference in Ocean City, MD and to discuss where edtech and generative AI are at in the present "techlash" moment and where its headed in the next 5 years. I appreciated the opportunity to share the current research as well as my hopes for what edtech can and can't get us in education to folks who are making decisions that impact students and families across the state. You can see my slides from the presentation [here](https://docs.google.com/presentation/d/1a0j2C0Vz8E-zyhvhP9-R_J6Y1Ma6Yz63R2XhXj2vGzE/edit?usp=sharing). Mili also loved getting to see the sunrise at the beach!
+This month I was invited to present at the Maryland Association of Counties (MACo) 2026 conference in Ocean City, MD and to discuss where edtech and generative AI are at in the present "techlash" moment and where its headed in the next 5 years. I appreciated the opportunity to share the current research as well as my hopes for what edtech can and can't get us in education to folks who are making decisions that impact students and families across the state. You can see my slides from the presentation [here](https://docs.google.com/presentation/d/1a0j2C0Vz8E-zyhvhP9-R_J6Y1Ma6Yz63R2XhXj2vGzE/edit?usp=sharing). 
+
+Mili also loved getting to sniff the sunrise at the beach!
 
 <div style="display: flex; gap: 10px; justify-content: space-between; margin: 1.5em 0;">
   <img src="{{ 'assets/images/events/mili_ocean_city.jpg' | relative_url }}" alt="Mili on the Ocean City beach" style="width: 49%; border-radius: 4px;">
